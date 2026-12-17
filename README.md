@@ -1,19 +1,22 @@
 # ScanTempo
-### Scanning Skills and Performance Game
+## Scanning Skills and Performance Game
 
-ScanTempo is an experimental word-based scanning game developed in Python.
+ScanTempo is an experimental application project exploring sequential visual scanning, timed selection, word recognition and performance measurement.
 
-It uses sequential visual scanning and keyboard selection to explore timing, accuracy, attention, recognition and decision-making.
+The project has two separate implementations:
 
-## How It Works
+1. **Linux desktop version** — developed in Python using Tkinter.
+2. **Android version** — developed separately in Python using Kivy.
 
-Items are presented one at a time in a continuous scanning sequence.
+The two implementations share the underlying concept but have separate source code, interfaces and development histories.
 
-The player presses the Space bar to select the currently highlighted item.
+## Linux Desktop Version
 
-The initial concept builds on a scanning keyboard prototype, expanding its word, phrase and sentence selection approach into a structured game.
+The original desktop project uses sequential visual scanning and keyboard selection.
 
-## Planned Features
+Its initial concept involves presenting items in a continuous scanning sequence. The user presses the Space bar to select the currently highlighted item.
+
+### Planned Features
 
 - Sequential word and phrase scanning
 - Sentence-building challenges
@@ -24,28 +27,52 @@ The initial concept builds on a scanning keyboard prototype, expanding its word,
 - Performance results
 - Restart and pause controls
 
-## Technology
+### Technology
 
 - Python
 - Tkinter
 - Local desktop application
 - Designed for offline use
 
-## Development Status
+### Development Status
 
 **Early development**
 
 The existing scanning keyboard prototype is retained in the `reference` folder as a starting point.
 
-The game itself will be developed separately, with incremental changes and testing.
+The desktop game is being developed separately from the Android implementation.
+
+## Android Version
+
+A separate Android application has been created using Python and Kivy.
+
+It currently contains two activities:
+
+- **Reaction Trainer** — timed word-selection rounds with performance measurements.
+- **Scanner Keyboard** — scanning-based word, letter and function selection.
+
+The Android application has experimental APK test releases. These are not yet established as stable releases, and broad device testing remains outstanding.
+
+Android project and releases:
+
+https://github.com/1Higgin/Android-Apps
+
+## Android Build System
+
+The Android application is built using a separate project:
+
+https://github.com/1Higgin/android-apk-factory
+
+The APK Factory provides reusable project creation and Android packaging facilities. It is not part of the Linux desktop application.
 
 ## Project Principles
 
-- Keep it simple.
-- Keep it lightweight.
+- Keep applications simple and lightweight.
 - Avoid unnecessary dependencies.
+- Design for local operation and offline use.
 - Measure actual performance rather than making unsupported claims.
 - Develop and test one feature at a time.
+- Keep the desktop and Android implementations distinct.
 
 ## Disclaimer
 
